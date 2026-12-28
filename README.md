@@ -2,6 +2,18 @@
 
 **Portfolio project for Snehal Gulhane | MCA graduate | Retail analytics demonstration**
 
+![Retail analytics overview, derived from synthetic data](retail-analytics-preview.svg)
+
+[Explore findings](outputs/findings.md) · [SQL queries](sql/analysis.sql) · [Excel workbook](outputs/retail_summary.xlsx) · [Download complete project](Snehal_Gulhane_Retail_Sales_Analytics.zip)
+
+### Key findings (synthetic data)
+
+| Revenue | Orders | Customers | Gross margin |
+|---:|---:|---:|---:|
+| ₹46.37 lakh | 1,800 | 508 | 35.62% |
+
+Margin fell from 40.44% at 0% discount to 24.76% at 20% discount. Next-month cohort retention was 24.6%; 55 at-risk repeat customers had ₹5.31 lakh of historic revenue. These findings suggest controlled tests, not causal claims.
+
 A reproducible end-to-end analytics project for a fictional Indian retailer. It demonstrates how to turn imperfect transaction data into validated KPIs, SQL reports, customer group summaries, and an interactive dashboard.
 
 > All transactions are **synthetic** and reproducibly generated for learning. No customer personally identifiable information or real sales results are included. This is an AI-assisted portfolio project: run the pipeline, understand the methodology and explain your own learning before describing the work in an interview.
