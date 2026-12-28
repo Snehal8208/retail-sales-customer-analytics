@@ -1,0 +1,27 @@
+line_id,reason
+BAD01,"invalid quantity, price or discount"
+BAD02,day is out of range for month
+BAD03,[<class 'decimal.ConversionSyntax'>]
+BAD04,"invalid quantity, price or discount"
+BAD05,missing order/customer
+BAD06,invalid money
+L00021,duplicate line ID
+L00022,duplicate line ID
+L00023,duplicate line ID
+L00024,duplicate line ID
+L00025,duplicate line ID
+L00026,duplicate line ID
+L00027,duplicate line ID
+L00028,duplicate line ID
+L00029,duplicate line ID
+L00030,duplicate line ID
+L00031,duplicate line ID
+L00032,duplicate line ID
+L00033,duplicate line ID
+L00034,duplicate line ID
+L00035,duplicate line ID
+L00036,duplicate line ID
+L00037,duplicate line ID
+L00038,duplicate line ID
+L00039,duplicate line ID
+L00040,duplicate line ID
